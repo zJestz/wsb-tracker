@@ -1,0 +1,13 @@
+{
+  "name": "wsb-tracker",
+  "version": "1.0.0",
+  "description": "Reddit WallStreetBets mention tracker",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {
+    "d3": "^7.9.0",
+    "electron": "^28.3.3"
+  }
+}
